@@ -1,0 +1,1 @@
+{"name":"signal-radar-6","private":true,"type":"module","scripts":{"preview":"node main.ts --preview","verify":"node verify.ts"}}
