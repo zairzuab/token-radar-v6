@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal / Launch Radar — radar-6 closest spec</title>
+<link rel="stylesheet" href="app.css">
+<script defer src="../data.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="app.js"></script>
+<script defer src="features.js"></script>
+</head>
+<body>
+<a class="skip" href="#board">Skip to candidate board</a>
+<header><div class="identity"><span class="radar-mark" aria-hidden="true"></span><strong>SIGNAL<span> / LAUNCH RADAR</span></strong><span class="version">radar-6 / CLOSEST SPEC</span></div><div class="source">DEFiLLAMA · 2026-11-14 <span class="offline">● OFFLINE SNAPSHOT</span></div></header>
+<main>
+<section class="hero"><div><div class="eyebrow">01 / RESEARCH BEFORE REWARDS</div><h1>Value the launch. <em>Discount the uncertainty.</em></h1><p id="answer"></p><p class="subtle">“Records no token” is an index observation, not proof. Values and farm returns are model scenarios, not promises.</p></div><div class="coverage"><div><b>40<span>/40</span></b><small>WATCHLIST COVERED</small></div><div><b>198</b><small>RANKED CANDIDATES</small></div><div><b>758</b><small>RECORDS ACCOUNTED</small></div><div><b>94</b><small>CLEAN CAP COMPS</small></div></div></section>
+<section class="method" aria-labelledby="model-title"><div class="section-line"><h2 id="model-title">02 / THE MODEL, NOT THE MARKETING</h2><span class="tag">5 FOLDS × 2 REPEATS · TRAIN-ONLY PREPROCESSING</span></div><div id="model-summary"></div><div class="method-bottom"><span id="dropped"></span><details id="model-details"><summary>Inspect fit, validation &amp; all category priors</summary><div id="method-full"></div></details></div></section>
+<section id="board" class="board-section" aria-labelledby="board-title"><div class="section-line"><h2 id="board-title">03 / CANDIDATE BOARD</h2><span id="count" aria-live="polite"></span></div><div class="toolbar"><div class="tabs" aria-label="Token status"><button id="pre" aria-pressed="true">Records no token</button><button id="live" aria-pressed="false">Token evidence · 24</button></div><div class="checks"><label><input id="watch" type="checkbox"> Watchlist only</label><label><input id="excluded" type="checkbox"> Show exclusions</label><button id="reset" class="quiet">Reset</button></div></div><div class="filters"><label class="search">Search protocols<input id="search" type="search" placeholder="Name, category, chain or slug…"></label><label>Category<select id="category"><option value="">All categories</option></select></label><label>Chain<select id="chain"><option value="">All chains</option></select></label><label>Sort by<select id="sort"><option value="value">Implied value ↓</option><option value="tvl">TVL ↓</option><option value="growth">7d growth ↓</option><option value="age">Tracking age ↓</option><option value="odds">Odds proxy ↓</option><option value="name">Name A–Z</option></select></label></div><div class="table-wrap"><table><thead id="columns"></thead><tbody id="rows"></tbody></table></div><p id="empty" hidden>No matches. Clear filters to return to the complete board.</p><div class="board-note">◇ House watchlist · Global ranks stay fixed under filters · Rank bands: 5th–95th percentile, 120 paired model refits; not forecast intervals.</div></section>
+<section id="exclusion-panel" class="method" hidden><div class="section-line"><h2>04 / EXCLUDED, NOT ERASED</h2><span>DISJOINT BUCKETS · NO DOUBLE COUNTING</span></div><div id="accounting"></div><div class="table-wrap"><table><thead><tr><th>Protocol / reason</th><th>Category</th><th>TVL</th><th>Token record</th></tr></thead><tbody id="excluded-rows"></tbody></table></div></section>
+<footer><div class="section-line"><h2>METHOD / LIMITS / CAPITAL AT RISK</h2><a href="METHOD.md">Read methodology ↗</a></div><p>12-month odds assume constant hazard, not validated future issuance. Logistic status CV misses targets on the restricted population (AUC 0.754/0.762, Brier 0.197/0.194 vs 0.80/0.18); cohort odds, value accuracy and walk range coverage remain weak. No event dates or follow-up exist. Snapshot features cannot form a historical backtest. Feature selection reuses CV.</p><p>TVL is not revenue; listing is not founding/issuance; cap is not FDV. Family names are heuristic. Allocations, eligibility, drop share, future TVL, gas and timing are assumptions. Band calibration and final-band replay are not independent coverage; honest coverage is separately shown. Nothing verifies a reward programme.</p><p id="disclaimer"></p></footer>
+</main>
+<dialog id="detail" aria-labelledby="detail-title"><div class="drawer-bar"><span>SIGNAL / RESEARCH FILE</span><button id="close" aria-label="Close protocol detail">Close ×</button></div><div id="detail-body"></div></dialog>
+<noscript>JavaScript is required. Run main.ts, then open the generated dashboard/index.html; all assets are local.</noscript>
+</body>
+</html>
