@@ -1,0 +1,222 @@
+{
+  "source": "Six pre-specified hybrids of the closest spec with the best metric-passing specs (lib/v6-hybrids.ts). Retained only if both the metric numbers and the rank composition improve. 0/6 retained. Full record: out-v6-closest/hybrids-summary.json.",
+  "hybrids": [
+    {
+      "short": "ref",
+      "idea": "closest alone + V5 curve",
+      "auc": [
+        0.754,
+        0.7624
+      ],
+      "brier": [
+        0.1965,
+        0.1937
+      ],
+      "audit": [
+        8,
+        20,
+        11,
+        3,
+        44,
+        14
+      ],
+      "audit_in20": 5,
+      "audit_max": 44,
+      "top10_watchlist": 7,
+      "farm": [
+        11,
+        37,
+        150
+      ],
+      "total_musd": 1266,
+      "retained": false,
+      "note": "reference"
+    },
+    {
+      "short": "H1",
+      "idea": "H1 logit 0.5 closest+metricPct",
+      "auc": [
+        0.8521,
+        0.8524
+      ],
+      "brier": [
+        0.1539,
+        0.1531
+      ],
+      "audit": [
+        20,
+        49,
+        8,
+        14,
+        40,
+        16
+      ],
+      "audit_in20": 4,
+      "audit_max": 49,
+      "top10_watchlist": 7,
+      "farm": [
+        8,
+        33,
+        157
+      ],
+      "total_musd": 1027,
+      "retained": false,
+      "note": "ensemble"
+    },
+    {
+      "short": "H2",
+      "idea": "H2 logit 0.65 closest+metricPct",
+      "auc": [
+        0.8411,
+        0.8424
+      ],
+      "brier": [
+        0.1611,
+        0.1603
+      ],
+      "audit": [
+        11,
+        38,
+        9,
+        7,
+        43,
+        18
+      ],
+      "audit_in20": 4,
+      "audit_max": 43,
+      "top10_watchlist": 7,
+      "farm": [
+        8,
+        37,
+        153
+      ],
+      "total_musd": 1099,
+      "retained": false,
+      "note": "ensemble"
+    },
+    {
+      "short": "H3",
+      "idea": "H3 probability 0.5 closest+metricPct",
+      "auc": [
+        0.8448,
+        0.8478
+      ],
+      "brier": [
+        0.158,
+        0.1561
+      ],
+      "audit": [
+        22,
+        47,
+        9,
+        11,
+        46,
+        19
+      ],
+      "audit_in20": 3,
+      "audit_max": 47,
+      "top10_watchlist": 7,
+      "farm": [
+        8,
+        32,
+        158
+      ],
+      "total_musd": 1057,
+      "retained": false,
+      "note": "ensemble"
+    },
+    {
+      "short": "H4",
+      "idea": "H4 closest odds + cat50 value",
+      "auc": [
+        0.754,
+        0.7624
+      ],
+      "brier": [
+        0.1965,
+        0.1937
+      ],
+      "audit": [
+        7,
+        23,
+        12,
+        3,
+        43,
+        14
+      ],
+      "audit_in20": 4,
+      "audit_max": 43,
+      "top10_watchlist": 7,
+      "farm": [
+        11,
+        41,
+        146
+      ],
+      "total_musd": 1292,
+      "retained": false,
+      "note": "value curve"
+    },
+    {
+      "short": "H5",
+      "idea": "H5 closest odds + catslope value",
+      "auc": [
+        0.754,
+        0.7624
+      ],
+      "brier": [
+        0.1965,
+        0.1937
+      ],
+      "audit": [
+        9,
+        30,
+        61,
+        3,
+        51,
+        22
+      ],
+      "audit_in20": 2,
+      "audit_max": 61,
+      "top10_watchlist": 7,
+      "farm": [
+        23,
+        33,
+        142
+      ],
+      "total_musd": 1495,
+      "retained": false,
+      "note": "value curve"
+    },
+    {
+      "short": "H6",
+      "idea": "H6 logit 0.35 closest+metricTvlage",
+      "auc": [
+        0.859,
+        0.8588
+      ],
+      "brier": [
+        0.1496,
+        0.1481
+      ],
+      "audit": [
+        41,
+        71,
+        19,
+        36,
+        45,
+        20
+      ],
+      "audit_in20": 2,
+      "audit_max": 71,
+      "top10_watchlist": 7,
+      "farm": [
+        7,
+        26,
+        165
+      ],
+      "total_musd": 976,
+      "retained": false,
+      "note": "ensemble"
+    }
+  ]
+}
